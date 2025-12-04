@@ -1,0 +1,14 @@
+import random
+
+animals = ["cat", "dog", "rabbit", "bird", "turtle"]
+colors = ["red", "blue", "green", "yellow", "purple"]
+actions = ["jumping", "running", "sleeping", "eating", "flying"]
+
+for i in range(10):
+    animal = random.choice(animals)
+    color = random.choice(colors)
+    action = random.choice(actions)
+
+    print(f"The {color} {animal} is {action}.")
+
+print("Done!")
